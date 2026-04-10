@@ -1,0 +1,11 @@
+numpy
+librosa
+tensorflow
+scikit-learn
+joblib
+textblob
+jiwer
+openai-whisper
+transformers
+torch
+gradio
